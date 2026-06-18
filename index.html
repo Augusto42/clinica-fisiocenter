@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Fisiocenter | Fisioterapia, Hidroterapia e Pilates em Conselheiro Pena - MG</title>
+    
+    <!-- Meta Tags SEO -->
+    <meta name="description" content="A Clínica Fisiocenter é referência em reabilitação neurológica, ortopédica, hidroterapia, hidroginástica, natação e pilates em Conselheiro Pena, MG. Agende sua consulta!">
+    <meta name="keywords" content="Fisioterapia Conselheiro Pena, Hidroterapia Conselheiro Pena, Hidroginástica, Pilates, Reabilitação Neurológica, Clínica Fisiocenter, Fisiocenter Raggi">
+    <meta name="author" content="Clínica Fisiocenter">
+    
+    <!-- Open Graph (para redes sociais) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Clínica Fisiocenter | Fisioterapia e Reabilitação em Conselheiro Pena - MG">
+    <meta property="og:description" content="Referência em reabilitação física, hidroterapia em piscina aquecida, pilates e atendimento médico especializado em Conselheiro Pena.">
+    <meta property="og:image" content="assets/hero_physio.png">
+    <meta property="og:url" content="https://www.instagram.com/clinicafisiocentercp/">
+    
+    <!-- Favicon (Stylized SVG) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%23074d32%22/><path d=%22M50 20 L50 80 M35 45 C35 30, 65 30, 65 45 C65 60, 35 60, 35 75%22 fill=%22none%22 stroke=%22%23d4af37%22 stroke-width=%228%22 stroke-linecap=%22round%22/><path d=%22M42 35 L58 35 M45 42 L55 42%22 stroke=%22%23ffffff%22 stroke-width=%224%22/></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo" aria-label="Fisiocenter Logo">
+                <svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="40" height="40">
+                    <circle cx="50" cy="50" r="46" fill="#074d32" stroke="#d4af37" stroke-width="2"/>
+                    <!-- Rod of Asclepius / Physiotherapy logo representation -->
+                    <path d="M50 15 L50 85" stroke="#d4af37" stroke-width="5" stroke-linecap="round"/>
+                    <!-- Snakes in S shape -->
+                    <path d="M35 40 C 35 25, 65 25, 65 40 C 65 52, 35 52, 35 65 C 35 75, 65 75, 65 60" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+                    <!-- Lightning Bolt (Fisioterapia symbol element) -->
+                    <path d="M45 35 L58 48 L48 52 L55 68" fill="none" stroke="#d4af37" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">FISIOCENTER</span>
+                    <span class="logo-subtitle">Conselheiro Pena</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                    <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#agendar" class="btn btn-secondary btn-header">Agendar Consulta</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-bg" style="background-image: url('assets/hero_physio.png');"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Saúde & Bem-Estar</span>
+                    <h1>Reabilitação e Movimento para uma Vida Melhor</h1>
+                    <p>Referência em fisioterapia, hidroterapia, hidroginástica e pilates em Conselheiro Pena. Cuidamos da sua saúde com dedicação e excelência desde 2002.</p>
+                    <div class="hero-actions">
+                        <a href="#agendar" class="btn btn-primary">Agendar pelo WhatsApp</a>
+                        <a href="#servicos" class="btn btn-outline">Nossos Serviços</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Contact Bar -->
+            <div class="quick-contact-bar">
+                <div class="container quick-contact-container">
+                    <div class="quick-info-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="quick-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(33) 3261-3616</p>
+                        </div>
+                    </div>
+                    <div class="quick-info-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="quick-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>Av. José Maurício de Vasconcelos, 1614 - Centro</p>
+                        </div>
+                    </div>
+                    <div class="quick-info-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="quick-icon"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        <div>
+                            <h4>Horário</h4>
+                            <p>Seg a Sex: 08:00 às 18:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Counter Section -->
+        <section class="stats-section">
+            <div class="container stats-container">
+                <div class="stat-card">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Anos de Tradição</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">10k+</span>
+                    <span class="stat-label">Pacientes Atendidos</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Dedicação Individualizada</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Modalidades Aquáticas</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="sobre" class="about-section">
+            <div class="container about-container">
+                <div class="about-image-wrapper">
+                    <img src="assets/rehab_room.png" alt="Sala de Reabilitação da Clínica Fisiocenter" class="about-img">
+                    <div class="about-img-accent"></div>
+                </div>
+                <div class="about-content">
+                    <span class="section-badge">Quem Somos</span>
+                    <h2>Nossa história, seu bem-estar</h2>
+                    <p>Fundada em 2002 pela família Raggi, a <strong>Clínica Fisiocenter</strong> nasceu com o propósito de oferecer o que há de melhor em reabilitação física e bem-estar para a população de Conselheiro Pena e região.</p>
+                    <p>Unindo profissionais qualificados, infraestrutura adaptada e um atendimento humanizado, nos tornamos o principal centro de tratamento em fisioterapia da cidade. Acreditamos que a reabilitação vai muito além de tratar sintomas: trata-se de devolver autonomia, sorrisos e qualidade de vida a cada paciente que passa por nossas portas.</p>
+                    
+                    <ul class="about-features">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Atendimento personalizado e humanizado</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Única clínica com piscina aquecida na região</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Estrutura moderna para todas as idades</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicos" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Especialidades</span>
+                    <h2>Nossos Serviços de Tratamento</h2>
+                    <p>Oferecemos soluções integradas de reabilitação e bem-estar físico para atender às necessidades específicas de cada fase da sua vida.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1: Ortopédica -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Orthopedic/Skeleton Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="9" x2="15" y2="15"></line><line x1="15" y1="9" x2="9" y2="15"></line></svg>
+                        </div>
+                        <h3>Fisioterapia Ortopédica</h3>
+                        <p>Tratamento focado em lesões musculoesqueléticas, fraturas, entorses, tendinites, dores crônicas na coluna e reabilitação pós-operatória.</p>
+                        <a href="#agendar" class="service-link" data-service="Fisioterapia Ortopédica">Agendar Avaliação &rarr;</a>
+                    </div>
+                    
+                    <!-- Service 2: Neurológica -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Brain/Neurology Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v12M6 12h12"></path></svg>
+                        </div>
+                        <h3>Reabilitação Neurológica</h3>
+                        <p>Fisioterapia neurofuncional (adulto e infantil) para pacientes com sequelas de AVC, Parkinson, paralisia cerebral, esclerose múltipla, entre outras.</p>
+                        <a href="#agendar" class="service-link" data-service="Reabilitação Neurológica">Agendar Avaliação &rarr;</a>
+                    </div>
+                    
+                    <!-- Service 3: Hidroterapia -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Water/Drop Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                        </div>
+                        <h3>Hidroterapia</h3>
+                        <p>Fisioterapia aquática realizada em piscina aquecida. O impacto reduzido facilita movimentos, alivia dores e acelera a reabilitação de artrose e traumas.</p>
+                        <a href="#agendar" class="service-link" data-service="Hidroterapia">Agendar Avaliação &rarr;</a>
+                    </div>
+                    
+                    <!-- Service 4: Hidroginástica -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Wave/Fitness Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><path d="M2 6c.6 0 1.2-.2 1.6-.6L6 3l2.4 2.4c.4.4 1 .6 1.6.6.6 0 1.2-.2 1.6-.6L14 3l2.4 2.4c.4.4 1 .6 1.6.6.6 0 1.2-.2 1.6-.6L22 3"></path><path d="M2 12c.6 0 1.2-.2 1.6-.6L6 9l2.4 2.4c.4.4 1 .6 1.6.6.6 0 1.2-.2 1.6-.6L14 9l2.4 2.4c.4.4 1 .6 1.6.6.6 0 1.2-.2 1.6-.6L22 9"></path><path d="M2 18c.6 0 1.2-.2 1.6-.6L6 15l2.4 2.4c.4.4 1 .6 1.6.6.6 0 1.2-.2 1.6-.6L14 15l2.4 2.4c.4.4 1 .6 1.6.6.6 0 1.2-.2 1.6-.6L22 15"></path></svg>
+                        </div>
+                        <h3>Hidroginástica</h3>
+                        <p>Exercícios dinâmicos na água para fortalecimento muscular, flexibilidade, condicionamento cardiovascular e socialização, ideal para a terceira idade.</p>
+                        <a href="#agendar" class="service-link" data-service="Hidroginástica">Agendar Aula &rarr;</a>
+                    </div>
+                    
+                    <!-- Service 5: Natação -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Swimmer representation Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><path d="M2 12h20M2 16h20M2 8h20"></path></svg>
+                        </div>
+                        <h3>Natação (Infantil e Adulto)</h3>
+                        <p>Aulas de natação em ambiente seguro e aquecido. Excelente para o desenvolvimento motor das crianças e condicionamento aeróbico dos adultos.</p>
+                        <a href="#agendar" class="service-link" data-service="Natação">Agendar Aula &rarr;</a>
+                    </div>
+                    
+                    <!-- Service 6: Pilates -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Balance/Lotus/Posture Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9z"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                        </div>
+                        <h3>Pilates Clínico</h3>
+                        <p>Exercícios controlados de fortalecimento do core, melhora da postura, flexibilidade e prevenção de dores na coluna, guiados por fisioterapeutas.</p>
+                        <a href="#agendar" class="service-link" data-service="Pilates Clínico">Agendar Aula &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Differentials Section -->
+        <section id="diferenciais" class="differentials-section">
+            <div class="container differentials-container">
+                <div class="differentials-content">
+                    <span class="section-badge badge-light">Nossos Diferenciais</span>
+                    <h2>Estrutura Completa Pensada para a sua Recuperação</h2>
+                    <p>Acreditamos que o ambiente de tratamento influencia diretamente na velocidade da melhora. Por isso, oferecemos uma estrutura única na região de Conselheiro Pena.</p>
+                    
+                    <div class="differential-item">
+                        <div class="diff-number">01</div>
+                        <div class="diff-text">
+                            <h3>Piscina Térmica Coberta</h3>
+                            <p>Uma piscina totalmente aquecida e coberta, garantindo conforto e segurança térmica para a prática de hidroterapia, hidroginástica e natação em qualquer estação do ano.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="differential-item">
+                        <div class="diff-number">02</div>
+                        <div class="diff-text">
+                            <h3>Estúdio de Pilates Equipado</h3>
+                            <p>Equipamentos de alta qualidade em madeira para a prática de Pilates Clínico, focados na reabilitação postural e no ganho de força muscular localizada.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="differential-item">
+                        <div class="diff-number">03</div>
+                        <div class="diff-text">
+                            <h3>Profissionais Especializados</h3>
+                            <p>Nossa equipe conta com fisioterapeutas experientes em reabilitação motora, neurológica e ortopédica, em constante atualização científica.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="differentials-image-wrapper">
+                    <img src="assets/pilates_studio.png" alt="Estúdio de Pilates na Clínica Fisiocenter" class="diff-img">
+                    <div class="diff-img-badge">
+                        <span class="diff-badge-number">100%</span>
+                        <span class="diff-badge-text">Climatizado e Equipado</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking & WhatsApp Custom Generator -->
+        <section id="agendar" class="booking-section">
+            <div class="container booking-container">
+                <div class="booking-card">
+                    <div class="booking-header">
+                        <h2>Agende seu Horário</h2>
+                        <p>Preencha os campos abaixo e nosso sistema gerará um link personalizado para você enviar diretamente ao nosso WhatsApp. É rápido e prático!</p>
+                    </div>
+                    
+                    <form id="whatsapp-generator-form" class="booking-form">
+                        <div class="form-group">
+                            <label for="client-name">Seu Nome Completo</label>
+                            <input type="text" id="client-name" placeholder="Ex: Maria Souza" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="select-service">Serviço Desejado</label>
+                                <select id="select-service" required>
+                                    <option value="" disabled selected>Selecione um serviço</option>
+                                    <option value="Fisioterapia Ortopédica">Fisioterapia Ortopédica</option>
+                                    <option value="Reabilitação Neurológica">Reabilitação Neurológica</option>
+                                    <option value="Hidroterapia">Hidroterapia</option>
+                                    <option value="Hidroginástica">Hidroginástica</option>
+                                    <option value="Natação">Natação</option>
+                                    <option value="Pilates Clínico">Pilates Clínico</option>
+                                    <option value="Atendimento Médico">Atendimento Médico</option>
+                                    <option value="Outro Serviço">Outro / Dúvida Geral</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="select-turn">Turno de Preferência</label>
+                                <select id="select-turn" required>
+                                    <option value="" disabled selected>Selecione o turno</option>
+                                    <option value="Manhã (08h às 12h)">Manhã</option>
+                                    <option value="Tarde (13h às 18h)">Tarde</option>
+                                    <option value="Qualquer Horário">Qualquer Horário</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="extra-notes">Deseja nos contar algo sobre o seu caso? (Opcional)</label>
+                            <textarea id="extra-notes" rows="3" placeholder="Ex: Sinto dores lombares constantes ou Estou agendando pós-operatório..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block btn-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="whatsapp-btn-icon"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                            Enviar Agendamento via WhatsApp
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="booking-info">
+                    <span class="section-badge">Praticidade</span>
+                    <h2>Agendamento Sem Complicações</h2>
+                    <p>Ao clicar no botão, uma conversa no WhatsApp se abrirá com todos os detalhes já preenchidos. Nossa equipe irá analisar a mensagem e confirmar sua data e hora de atendimento em minutos.</p>
+                    
+                    <div class="info-bullets">
+                        <div class="info-bullet">
+                            <div class="bullet-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="bullet-svg"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <p><strong>Retorno rápido:</strong> Resposta comercial em horário de funcionamento de segunda a sexta.</p>
+                        </div>
+                        <div class="info-bullet">
+                            <div class="bullet-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="bullet-svg"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <p><strong>Flexibilidade:</strong> Remarque ou mude sua sessão diretamente no chat.</p>
+                        </div>
+                        <div class="info-bullet">
+                            <div class="bullet-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="bullet-svg"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <p><strong>Acompanhamento:</strong> Receba lembretes das suas sessões na véspera.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="depoimentos" class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Depoimentos</span>
+                    <h2>O que Dizem Nossos Pacientes</h2>
+                    <p>A maior recompensa pelo nosso trabalho é acompanhar a evolução e a conquista de autonomia de cada paciente.</p>
+                </div>
+                
+                <div class="testimonials-carousel-wrapper">
+                    <div class="testimonials-carousel" id="testimonials-carousel">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-card">
+                            <div class="quote-mark">&ldquo;</div>
+                            <p class="testimonial-text">Depois de sofrer um AVC, achei que não recuperaria meus movimentos do braço direito. Com a paciência e dedicação da fisioterapia neurológica da Fisiocenter, hoje consigo fazer minhas tarefas diárias sozinho. Sou muito grato à equipe!</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">JR</div>
+                                <div class="author-info">
+                                    <h4>José Roberto M.</h4>
+                                    <span>Paciente de Fisioterapia Neurofuncional</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="testimonial-card">
+                            <div class="quote-mark">&ldquo;</div>
+                            <p class="testimonial-text">A hidroginástica na piscina aquecida mudou minha rotina. Minhas dores nas articulações por conta da artrose diminuíram 90% e eu me sinto com muito mais energia. O ambiente é maravilhoso e a equipe é nota 10!</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">AM</div>
+                                <div class="author-info">
+                                    <h4>Ana Maria S.</h4>
+                                    <span>Aluna de Hidroginástica</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 3 -->
+                        <div class="testimonial-card">
+                            <div class="quote-mark">&ldquo;</div>
+                            <p class="testimonial-text">Minha filha faz natação infantil e ama as aulas. A piscina é super limpa, bem quentinha e os professores cuidam muito bem dos pequenos. Vi uma melhora incrível na respiração e na postura dela.</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">PC</div>
+                                <div class="author-info">
+                                    <h4>Patricia C.</h4>
+                                    <span>Mãe da Alice (Natação Infantil)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-dots" id="carousel-dots">
+                        <!-- Generated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container faq-container">
+                <div class="faq-intro">
+                    <span class="section-badge">Dúvidas Comuns</span>
+                    <h2>Perguntas Frequentes</h2>
+                    <p>Preparamos respostas para as dúvidas mais comuns de quem está iniciando o seu processo de reabilitação física ou querendo iniciar atividades na água.</p>
+                    
+                    <div class="faq-cta-box">
+                        <h4>Ainda tem dúvidas?</h4>
+                        <p>Fale diretamente com nossa recepção pelo WhatsApp agora mesmo.</p>
+                        <a href="https://wa.me/553332613616?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20os%20servi%C3%A7os%20da%20Fisiocenter." target="_blank" class="btn btn-outline-primary btn-block">Tirar Dúvidas</a>
+                    </div>
+                </div>
+                
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Preciso de encaminhamento médico para iniciar a fisioterapia?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Não é obrigatório. O fisioterapeuta é um profissional de primeiro contato e tem total autonomia para avaliar o seu caso, diagnosticar a disfunção e prescrever o tratamento adequado. No entanto, se você possuir exames de imagem ou encaminhamento médico, traga-os na primeira avaliação para complementar o diagnóstico.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Quais roupas devo usar para a Hidroterapia ou Hidroginástica?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Recomendamos o uso de maiô, sunga ou bermuda de tecido leve adequado para piscina. Também é fundamental o uso de touca de natação. Se necessário, nossa equipe indicará o uso de chinelos antiderrapantes na área de acesso à piscina para evitar escorregões.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>A clínica aceita convênios ou o atendimento é apenas particular?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Nosso atendimento em Conselheiro Pena é focado na modalidade particular, garantindo maior tempo dedicado a cada paciente e um tratamento 100% focado na sua evolução individualizada. Emitimos nota fiscal e relatórios detalhados para que você possa solicitar reembolso junto ao seu plano de saúde, caso ele possua essa modalidade.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Como funciona o Pilates Clínico?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>O Pilates Clínico é direcionado por um fisioterapeuta capacitado e foca na reabilitação e prevenção de dores na coluna e articulações. Diferente do pilates fitness comum, cada exercício é adaptado respeitando as limitações físicas e o diagnóstico clínico do paciente, utilizando molas e aparelhos para dar suporte ou resistência controlada.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="contact-section">
+            <div class="container contact-container">
+                <div class="contact-card-wrapper">
+                    <div class="contact-info-card">
+                        <h2>Fale Conosco</h2>
+                        <p>Visite-nos ou entre em contato pelos nossos canais oficiais de atendimento em Conselheiro Pena.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="detail-svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Telefone / WhatsApp Business</h4>
+                                    <p><a href="https://wa.me/553332613616" target="_blank">(33) 3261-3616</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="detail-svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Endereço</h4>
+                                    <p>Av. José Maurício de Vasconcelos, 1614 - Centro<br>Conselheiro Pena - MG, CEP 35240-000</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="detail-svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <h4>Instagram</h4>
+                                    <p><a href="https://www.instagram.com/clinicafisiocentercp/" target="_blank">@clinicafisiocentercp</a></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="map-btn-wrapper">
+                            <a href="https://maps.google.com/?q=Avenida+Jose+Mauricio+de+Vasconcelos,+1614,+Centro,+Conselheiro+Pena,+MG" target="_blank" class="btn btn-secondary btn-block">Ver Rotas no Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map-mockup">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=Av.%20Jos%C3%A9%20Maur%C3%ADcio%20de%20Vasconcelos%2C%201614%20-%20Centro%2C%20Conselheiro%20Pena%20-%20MG&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; display:block;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col-about">
+                <div class="footer-logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="30" height="30">
+                        <circle cx="50" cy="50" r="46" fill="#ffffff"/>
+                        <path d="M50 15 L50 85" stroke="#074d32" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M35 40 C 35 25, 65 25, 65 40 C 65 52, 35 52, 35 65 C 35 75, 65 75, 65 60" fill="none" stroke="#d4af37" stroke-width="5" stroke-linecap="round"/>
+                    </svg>
+                    <span class="footer-brand">FISIOCENTER</span>
+                </div>
+                <p>Cuidando do movimento e da sua saúde em Conselheiro Pena desde 2002. Fisioterapia neurológica, ortopédica, hidroterapia e muito mais.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/clinicafisiocentercp/" target="_blank" aria-label="Instagram Fisiocenter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.facebook.com/fisiocentercp/" target="_blank" aria-label="Facebook Fisiocenter">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col-links">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Nossos Serviços</a></li>
+                    <li><a href="#diferenciais">Diferenciais</a></li>
+                    <li><a href="#contato">Fale Conosco</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col-hours">
+                <h3>Horário de Funcionamento</h3>
+                <ul>
+                    <li><span>Segunda-feira:</span> 08:00 - 18:00</li>
+                    <li><span>Terça-feira:</span> 08:00 - 18:00</li>
+                    <li><span>Quarta-feira:</span> 08:00 - 18:00</li>
+                    <li><span>Quinta-feira:</span> 08:00 - 18:00</li>
+                    <li><span>Sexta-feira:</span> 08:00 - 18:00</li>
+                    <li><span>Sáb, Dom & Feriados:</span> Fechado</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Clínica Fisiocenter CP. Todos os direitos reservados. Fisiocenter Raggi Ltda.</p>
+                <p>Desenvolvido com carinho para Conselheiro Pena - MG</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/553332613616?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20informa%C3%A7%C3%B5es%20sobre%20as%20sess%C3%B5es%20e%20aulas%20na%20Fisiocenter." 
+       target="_blank" 
+       class="floating-whatsapp" 
+       id="floating-whatsapp"
+       aria-label="Fale conosco pelo WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="whatsapp-float-icon">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <span class="whatsapp-tooltip">Dúvidas? Fale Conosco!</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
